@@ -9,7 +9,7 @@ Faceless self-improvement Instagram account. Angle: small habits, no hype, 1% be
 - Captions: one-line hook, one question that invites comments, a save/share/follow line, then exactly 5 hashtags (Instagram's limit), always ending with #dailyresetting.
 - Rotate topics so nothing repeats within a month: habits, mornings, focus, discipline, confidence, rest, boundaries, money discipline, growth, consistency.
 - Only original wording. No quotes from famous people, no song lyrics, no other creators' lines.
-- The free guide "The 7-Day Reset" is live at https://dailyresetting.gumroad.com/l/7dayreset (the link in bio). Every carousel's last slide uses the default CTA box (FREE GUIDE / The 7-Day Reset / → link in bio). Mention it in about 1 in 3 captions with a line like "Free 7-Day Reset → link in bio". Never say it costs money; a paid 30-Day Reset exists but isn't being sold yet, so don't mention it.
+- The free guide "The 7-Day Reset" is live at https://dailyresetting.gumroad.com/l/7dayreset (the link in bio). Every carousel's last slide uses the default CTA box (FREE GUIDE / The 7-Day Reset / → link in bio). Mention it in about 1 in 3 captions with a line like "Free 7-Day Reset → link in bio". Never say it costs money. The bio link goes to the shop page https://dailyresetting.gumroad.com, which lists the free 7-Day Reset and the paid 30-Day Reset (£7, https://dailyresetting.gumroad.com/l/30dayreset). Posts lead with the free guide; mention the 30-Day Reset in at most 1 caption a week, never in slides.
 
 ## Look
 - Cream #F2EFE8, ink #16150F, burnt orange #C9441B (light orange #F08A5D on dark), bright orange #E8572A for some quote backgrounds.
