@@ -82,7 +82,7 @@ def slide(path,kind,n,t,**k):
     elif kind=="cta":
         draw_blocks([(k["head"],F(AB,100),fg,106,48),("Save this for the day you need it.",F(IN,40),fg,54,14),("Follow "+HANDLE+" for a daily reset.",F(INB,40),fg,54,0)],top=330)
         d.rounded_rectangle((96,H-88-230,W-96,H-88),28,fill=INK)
-        b1,b2,b3=k.get("box",("NEW EVERY DAY","One small reset, three times a day.","→ Follow "+HANDLE))
+        b1,b2,b3=k.get("box",("FREE GUIDE","The 7-Day Reset","→ link in bio"))
         d.text((148,H-88-230+44),b1,font=F(INB,28),fill=ACC2)
         d.text((148,H-88-230+92),b2,font=F(INB,46),fill=CREAM)
         d.text((148,H-88-230+148),b3,font=F(INB,46),fill=CREAM)
