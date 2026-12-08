@@ -16,6 +16,7 @@ Faceless self-improvement Instagram account. Angle: small habits, no hype, 1% be
 - Fonts: Archivo Black for headlines (npm package @fontsource/archivo-black, file files/archivo-black-latin-400-normal.woff), Inter for body text.
 - Carousels: 1080x1350 JPG, 5–6 slides: cover → optional dark statement → numbered points 01/02/03 → CTA slide.
 - Reels: 1080x1920 MP4, 30 fps, 8–17 s, words pop in, progress bar. Every Reel gets original background music: after rendering, call add_music(path, seed) with a different seed each time (for example the date as a number plus the slot). Never use songs or audio from anywhere else.
+- Grid previews: Instagram's profile grid shows every post as a 3:4 centre crop, and a Reel's cover is frame 0 unless set — which in these Reels is a blank background. So always set the cover: on each Reel's video asset add metadata.thumbnailOffset in milliseconds at a moment when the headline is fully shown (tip Reels: 2000, the first scene's hook; quote Reels: 5000, the full quote). Keep headlines inside the middle of the frame so the 3:4 crop never cuts them.
 - `lib.py` in this repository draws both. It has `slide()`, `reel()`, `quote_reel()`, `add_music()` and `story()`.
 
 ## Where things are

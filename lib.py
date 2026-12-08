@@ -38,7 +38,7 @@ def reel(outname,scenes,W=1080,H=1920):
         for f in range(n):
             t=f/FPS
             img=Image.new("RGB",(W,H),bg); ov=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
-            d.text((100,210),HANDLE,font=fs,fill=fg+(200,))
+            d.text((100,300),HANDLE,font=fs,fill=fg+(200,))
             for w,font,color,x,y,i in items:
                 a=ease((t-0.15-i*0.11)/0.28)
                 if a<=0: continue
