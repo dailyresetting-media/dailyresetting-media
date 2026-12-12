@@ -1,0 +1,212 @@
+[
+ {
+  "id": 1,
+  "designer": "Alexander McQueen",
+  "collection": "Highland Rape",
+  "season": "AW 1995",
+  "used": "2026-12-12"
+ },
+ {
+  "id": 2,
+  "designer": "Christian Dior",
+  "collection": "Corolle line (New Look)",
+  "season": "SS 1947",
+  "used": "2026-12-13"
+ },
+ {
+  "id": 3,
+  "designer": "Martin Margiela",
+  "collection": "Debut collection",
+  "season": "SS 1989",
+  "used": "2026-12-14"
+ },
+ {
+  "id": 4,
+  "designer": "Gianni Versace",
+  "collection": "Supermodel \"Freedom\" finale",
+  "season": "AW 1991",
+  "used": "2026-12-15"
+ },
+ {
+  "id": 5,
+  "designer": "Comme des Garçons",
+  "collection": "Body Meets Dress, Dress Meets Body",
+  "season": "SS 1997",
+  "used": "2026-12-16"
+ },
+ {
+  "id": 6,
+  "designer": "Elsa Schiaparelli",
+  "collection": "Circus",
+  "season": "Summer 1938",
+  "used": "2026-12-17"
+ },
+ {
+  "id": 7,
+  "designer": "Alexander McQueen",
+  "collection": "No. 13",
+  "season": "SS 1999",
+  "used": "2026-12-18"
+ },
+ {
+  "id": 8,
+  "designer": "Yves Saint Laurent",
+  "collection": "Le Smoking",
+  "season": "AW 1966",
+  "used": null
+ },
+ {
+  "id": 9,
+  "designer": "Helmut Lang",
+  "collection": "Online show",
+  "season": "AW 1998",
+  "used": null
+ },
+ {
+  "id": 10,
+  "designer": "Raf Simons",
+  "collection": "Riot Riot Riot",
+  "season": "AW 2001",
+  "used": null
+ },
+ {
+  "id": 11,
+  "designer": "Paco Rabanne",
+  "collection": "12 Unwearable Dresses",
+  "season": "SS 1966",
+  "used": null
+ },
+ {
+  "id": 12,
+  "designer": "Hussein Chalayan",
+  "collection": "Afterwords",
+  "season": "AW 2000",
+  "used": null
+ },
+ {
+  "id": 13,
+  "designer": "Tom Ford for Gucci",
+  "collection": "Velvet hipsters collection",
+  "season": "AW 1995",
+  "used": null
+ },
+ {
+  "id": 14,
+  "designer": "Vivienne Westwood",
+  "collection": "Anglomania",
+  "season": "AW 1993",
+  "used": null
+ },
+ {
+  "id": 15,
+  "designer": "Cristóbal Balenciaga",
+  "collection": "The sack dress",
+  "season": "1957",
+  "used": null
+ },
+ {
+  "id": 16,
+  "designer": "John Galliano",
+  "collection": "Les Incroyables",
+  "season": "1984 graduate show",
+  "used": null
+ },
+ {
+  "id": 17,
+  "designer": "Rick Owens",
+  "collection": "Vicious",
+  "season": "SS 2014",
+  "used": null
+ },
+ {
+  "id": 18,
+  "designer": "André Courrèges",
+  "collection": "Space Age (\"Moon Girl\")",
+  "season": "SS 1964",
+  "used": null
+ },
+ {
+  "id": 19,
+  "designer": "Jean Paul Gaultier",
+  "collection": "Et Dieu créa l'homme",
+  "season": "SS 1985",
+  "used": null
+ },
+ {
+  "id": 20,
+  "designer": "Gianni Versace",
+  "collection": "Jungle print dress",
+  "season": "SS 2000",
+  "used": null
+ },
+ {
+  "id": 21,
+  "designer": "Prada",
+  "collection": "\"Ugly chic\"",
+  "season": "SS 1996",
+  "used": null
+ },
+ {
+  "id": 22,
+  "designer": "Yves Saint Laurent",
+  "collection": "Mondrian collection",
+  "season": "AW 1965",
+  "used": null
+ },
+ {
+  "id": 23,
+  "designer": "Thierry Mugler",
+  "collection": "La Chimère (couture)",
+  "season": "AW 1997",
+  "used": null
+ },
+ {
+  "id": 24,
+  "designer": "Vivienne Westwood & Malcolm McLaren",
+  "collection": "Pirate",
+  "season": "AW 1981",
+  "used": null
+ },
+ {
+  "id": 25,
+  "designer": "John Galliano for Dior",
+  "collection": "Couture (\"Hobo\")",
+  "season": "SS 2000",
+  "used": null
+ },
+ {
+  "id": 26,
+  "designer": "Raf Simons",
+  "collection": "Closer",
+  "season": "AW 2003",
+  "used": null
+ },
+ {
+  "id": 27,
+  "designer": "Alexander McQueen",
+  "collection": "Plato's Atlantis",
+  "season": "SS 2010",
+  "used": null
+ },
+ {
+  "id": 28,
+  "designer": "Comme des Garçons",
+  "collection": "\"Destroy\" collection",
+  "season": "AW 1982",
+  "used": null
+ },
+ {
+  "id": 29,
+  "designer": "Karl Lagerfeld for Chanel",
+  "collection": "Debut couture",
+  "season": "SS 1983",
+  "used": null
+ },
+ {
+  "id": 30,
+  "designer": "Martin Margiela for Hermès",
+  "collection": "Debut",
+  "season": "AW 1998",
+  "used": null
+ }
+]
