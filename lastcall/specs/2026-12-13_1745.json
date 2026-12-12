@@ -1,42 +1,37 @@
 {
- "id": "lca007",
+ "id": "lca068",
  "name": "2026-12-13_1745",
- "year": "c. 1860",
- "brand": "Dr. C.Y. Girard's Ginger Brandy · New York",
+ "year": "1896",
+ "brand": "Champagne Ruinart · Alphonse Mucha",
  "slides": [
   {
    "type": "story",
    "label": "The story",
-   "title": "Brandy, sold as medicine",
-   "body": "In the 1800s, cholera swept through American cities again and again, and nobody yet knew how to treat it properly.\n\nInto that fear stepped products like this one: ginger brandy, sold in shops under a doctor's name and a big promise. The poster shows hunters reviving a sick friend with a dose from the bottle."
+   "title": "Mucha's early break, for the oldest house",
+   "body": "In 1896 Alphonse Mucha was a newly famous name in Paris, after his poster for Sarah Bernhardt in Gismonda. The printer F. Champenois began turning his drawings into ads.\n\nThis one was for Ruinart, founded in Reims on 1 September 1729 and usually called the first established Champagne house."
   },
   {
    "type": "detail",
-   "box": [
-    0.2,
-    0.42,
-    0.76,
-    0.79
-   ],
+   "box": [0.60, 0.25, 0.96, 0.50],
    "label": "Look closer",
-   "caption": "The cure in action. Below, the poster promises 'a certain cure' for cholera, colic, cramps, dysentery, chills and fever."
+   "caption": "Instead of bubbles, Mucha drew little stars spilling out of the coupe and drifting up towards the lettering."
   },
   {
    "type": "story",
    "label": "What happened next",
-   "title": "No rules, so anything went",
-   "body": "Before the US Pure Food and Drug Act of 1906, sellers could claim almost anything. Alcohol-heavy 'tonics', 'bitters' and 'brandies' were everywhere.\n\nThe poster was printed by Robertson, Seibert & Shearman of Fulton Street, New York, a lithography firm that made adverts and city views. A copy is now held by the Library of Congress."
+   "title": "The poster went home to Reims",
+   "body": "In November 1896 it hung in an exhibition of art posters held in Reims, Ruinart's own city. Mucha went on to design for Moët & Chandon, Bénédictine and many others.\n\nRuinart is still in Reims, ageing wine in chalk pits first dug in Roman times. The cellars became a listed historic monument in 1931."
   },
   {
    "type": "end"
   }
  ],
- "caption": "\"A certain cure for cholera.\" Spoiler: it wasn't.\n\nAround 1860, this colourful lithograph was made to hang in American shops ('For sale here'), promising that Dr. C.Y. Girard's Ginger Brandy would fix cholera, colic, cramps, dysentery and fevers. The scene shows two hunters in the woods reviving a collapsed friend with a swig from the bottle.\n\nIt was a golden age for health claims on alcohol. With no food and drug laws until 1906, 'tonics' and 'bitters' were sold as medicine, and people bought them, because cholera was terrifying and real treatment was scarce.\n\n🎨 Robertson, Seibert & Shearman, lithographers · New York, c. 1860\n📜 Public domain, via Wikimedia Commons / Library of Congress\n\nWhat's the most ridiculous health claim you've seen on an old ad?\n\n#vintageads #vintageposter #quackmedicine #medicalhistory #victorianera #americanhistory #advertisinghistory #lithograph\n\nArchive material for history lovers. 18+ · Please drink responsibly.",
+ "caption": "The first Champagne house, drawn by the man who defined Art Nouveau.\n\nIn 1896 Alphonse Mucha was the talk of Paris. His poster for Sarah Bernhardt's play Gismonda had made his name, and the printer F. Champenois was putting him to work on advertising. This poster for Ruinart Père et Fils was one of his early commissions for them.\n\nRuinart was founded in Reims in 1729 by Nicolas Ruinart and is usually described as the oldest established Champagne house. Its cellars are old Gallo-Roman chalk pits, bought in 1768 and listed as a historic monument in 1931.\n\nLook at the coupe: no bubbles, just a shower of stars.\n\n🎨 Alphonse Mucha · France, 1896\n📜 Public domain, via Wikimedia Commons / BnF Gallica\n\nMucha or Cappiello: whose style do you prefer?\n\n#vintageads #vintageposter #mucha #artnouveau #champagne #belleepoque #advertisinghistory #reims\n\nArchive material for history lovers. 18+ · Please drink responsibly.",
  "alt": [
-  "Colour lithograph advertising Dr. C.Y. Girard's Ginger Brandy, c. 1860: in a forest, a hunter kneels to give brandy to a collapsed companion while another holds a horse. Text: 'For sale here'.",
-  "Text slide: brandy sold as medicine.",
-  "Close-up of the hunter holding the brandy bottle to his collapsed companion's lips.",
-  "Text slide: what happened next.",
+  "1896 Art Nouveau poster by Alphonse Mucha for Champagne Ruinart Père et Fils: a woman with huge swirling copper hair, draped in pale green cloth, raises a champagne coupe from which small stars float upward, under ornate 'Champagne Ruinart' lettering.",
+  "Text slide: Mucha's early poster for Ruinart, the oldest established Champagne house.",
+  "Close-up of the raised champagne coupe with pale green stars spilling out of it.",
+  "Text slide: the poster's exhibition in Reims and Ruinart's chalk cellars.",
   "End card: Last call. Follow @thelastcallarchive."
  ]
 }
