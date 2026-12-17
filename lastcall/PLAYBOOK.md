@@ -24,7 +24,7 @@ Everything for this account is in the `lastcall/` folder of the `dailyresetting-
 ## Downloading a scan
 Wikimedia only serves **standard thumbnail widths** (960, 1280, 1920) to us and rate-limits hard. Use:
 `python3 -c "import sys; sys.path.insert(0,'.'); import commons; ..."` with the thumb URL pattern
-`https://upload.wikimedia.org/wikipedia/commons/thumb/<a>/<ab>/<File>/<W>px-<File>` (add `.jpg` after the name for .tif files), where W is 1920 if the original is wider than 1920, else 1280, else 960 (or the original URL if smaller than 960). `commons.download()` retries 429s by itself; expect about one image a minute. Save with Pillow as RGB JPEG, longest side 2000, quality 88, to `src/<id>.jpg`. Look at it with the Read tool before using it.
+`https://upload.wikimedia.org/wikipedia/commons/thumb/<a>/<ab>/<File>/<W>px-<File>` (add `.jpg` after the name for .tif files), where W is 1920 if the original is wider than 1920, else 1280, else 960 (or the original URL if smaller than 960). Strip the `?utm_...` query from the API's `url` before building this, or you get a 400. `commons.download()` retries 429s by itself; expect about one image a minute. Save with Pillow as RGB JPEG, longest side 2000, quality 88, to `src/<id>.jpg`. Look at it with the Read tool before using it.
 
 ## Research (most important rule: be accurate)
 For every ad, search the web (at least 2 searches) and read reliable sources: museum/library records (LoC, BnF, V&A, LACMA, Met, Poster House), Wikipedia, brand histories, reputable drinks writers. Check the Commons file page description too.
