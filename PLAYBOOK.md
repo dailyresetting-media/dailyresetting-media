@@ -3,7 +3,7 @@
 Faceless self-improvement Instagram account. Angle: small habits, no hype, 1% better daily.
 
 ## Posting plan
-- 3 posts a day, UK time (Europe/London): 07:30 quote Reel, 12:30 carousel, 19:00 tip Reel.
+- 3 posts a day, US Eastern time (America/New_York; UTC-05:00 in winter, UTC-04:00 from the second Sunday of March to the first Sunday of November): 07:30 quote Reel, 12:30 carousel, 19:00 tip Reel.
 - Plus 1 Story a day at 13:00 promoting that day's carousel: story(path, carousel headline), posted with metadata.instagram {type: "story", shouldShareToFeed: false}, one image asset, no caption needed.
 - Buffer free plan: at most 10 scheduled posts at a time (Stories count). Never go over it. Fill the soonest empty slots first, in time order; feed posts take priority over a Story at the same date if only one slot is left.
 - Captions: one-line hook, one question that invites comments, a save/share/follow line, then exactly 5 hashtags (Instagram's limit), always ending with #dailyresetting.
